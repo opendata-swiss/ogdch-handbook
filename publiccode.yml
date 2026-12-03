@@ -21,7 +21,7 @@ description:
   en:
     localisedName: Handbook opendata.swiss
     shortDescription: Handbook provides documentation and guidelines to publish and consume data on opendata.swiss
-    longDescription: [Handbook](https://handbook.opendata.swiss) for opendata.swiss serves as documentation and provides guidelines for data publishers in 
+    longDescription: The [Handbook](https://handbook.opendata.swiss) for opendata.swiss serves as documentation and provides guidelines for data publishers in 
       the process of publishing their data on opendata.swiss. Data users can find instructions on how to search for data
       efficiently and how to make use of the data via API.
     features:
