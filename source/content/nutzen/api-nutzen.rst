@@ -120,7 +120,7 @@ Beispiel API Response
         "help": "https://ckan.opendata.swiss/api/3/action/help_show?name=package_show", 
         "success": true, 
         "result": {
-            "owner_org": "4309c328-c618-4077-bcdc-378a21ee1b46"
+            "owner_org": "4309c328-c618-4077-bcdc-378a21ee1b46",
             "maintainer": "info@bfs.admin.ch", 
             "issued": "2023-03-01T00:00:00", 
             "title_for_slug": "csv-file-der-datensatze-auf-opendata-swiss", 
